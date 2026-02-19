@@ -8,12 +8,7 @@ import { initializeApp }
 import { getDatabase, ref, set, update, push, remove, get, onValue }
   from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js';
 
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
+// ── Firebase config ──────────────────────────────────────────
 const firebaseConfig = {
   apiKey: "AIzaSyBNlDj-ZBwH1bqvT-Qry6ZNZoet7mkSt7E",
   authDomain: "inbetween-game-9b749.firebaseapp.com",
@@ -24,10 +19,7 @@ const firebaseConfig = {
   appId: "1:373345552651:web:5d40eaa32e1840e7f97a0e"
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-
-const firebaseApp = initializeApp(FIREBASE_CONFIG);
+const firebaseApp = initializeApp(firebaseConfig);
 const db          = getDatabase(firebaseApp);
 
 // ── Session state ────────────────────────────────────────────
